@@ -36,3 +36,13 @@ Se este projeto ajuda no seu trabalho e você quiser contribuir financeiramente 
 - **PayPal (e-mail do destinatário):** `paypal@ciatto.com.br`
 
 A contribuição é voluntária e não é necessária para usar o projeto. Confira o destinatário no seu aplicativo antes de confirmar a transferência.
+
+### Pix pelo app do banco
+
+<img src=".github/apoio-pix.svg" alt="QR Pix da CIATTO, contribuição voluntária sem valor fixo" width="200" />
+
+No app do seu banco, abra **Pix → Pagar com QR Code**, leia a imagem, confira o destinatário e escolha o valor. Para pagar no mesmo celular, use **Pix Copia e Cola** com este código:
+
+```text
+00020126390014br.gov.bcb.pix0117pix@ciatto.com.br5204000053039865802BR5906CIATTO6005NATAL62070503***63048352
+```
