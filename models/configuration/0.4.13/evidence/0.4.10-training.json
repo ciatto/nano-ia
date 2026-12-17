@@ -1,0 +1,234 @@
+{
+  "caveat": "Synthetic existing data; all tests already observed in earlier rounds. No independent new quality claim. Native training and exporter verified, no actions or deployment.",
+  "checkpoint_sha256": "adfa5936a48dcbd7f3eb0693064f8f62a308284ca6f976396c68c0ef5d08f523",
+  "counts": {
+    "regression_c": 84,
+    "regression_d": 60,
+    "regression_older": 255,
+    "train": 2133,
+    "validation": 258
+  },
+  "dataset_sha256": "ce943ad45536400eba2f99e8ba1a1878a3ee1de1834c30b570db51c321d72f23",
+  "elapsed_seconds": 0.491984916,
+  "experimental": true,
+  "int4": {
+    "bytes": 13489,
+    "cutoffs": {
+      "goal": 0.8030150625328947,
+      "profile": 0.4917822567912843,
+      "segment": 0.801814543989738
+    },
+    "sha256": "a95742660da58690173f6ad42259572ca20821797cfe9d5a33e21fc0b8e3fc37"
+  },
+  "int8": {
+    "bytes": 25974,
+    "cutoffs": {
+      "goal": 0.8884849814427656,
+      "profile": 0.7058024253736994,
+      "segment": 0.7699348927423286
+    },
+    "sha256": "db9a588c4c5b57af9830315c6de8df01e4f7a4daf9e0610445447d0ce8028a6a"
+  },
+  "metrics": {
+    "regression_c": {
+      "baseline": {
+        "false_suggestions": 0,
+        "hits": 58,
+        "known": 48,
+        "known_correct": 22,
+        "n": 84,
+        "refused": 36,
+        "unknown": 36,
+        "wrong_known": 1
+      },
+      "int4": {
+        "false_suggestions": 1,
+        "hits": 60,
+        "known": 48,
+        "known_correct": 25,
+        "n": 84,
+        "refused": 35,
+        "unknown": 36,
+        "wrong_known": 2
+      },
+      "int8": {
+        "false_suggestions": 2,
+        "hits": 58,
+        "known": 48,
+        "known_correct": 24,
+        "n": 84,
+        "refused": 34,
+        "unknown": 36,
+        "wrong_known": 1
+      }
+    },
+    "regression_d": {
+      "baseline": {
+        "false_suggestions": 3,
+        "hits": 46,
+        "known": 24,
+        "known_correct": 13,
+        "n": 60,
+        "refused": 33,
+        "unknown": 36,
+        "wrong_known": 1
+      },
+      "int4": {
+        "false_suggestions": 1,
+        "hits": 52,
+        "known": 24,
+        "known_correct": 17,
+        "n": 60,
+        "refused": 35,
+        "unknown": 36,
+        "wrong_known": 0
+      },
+      "int8": {
+        "false_suggestions": 1,
+        "hits": 52,
+        "known": 24,
+        "known_correct": 17,
+        "n": 60,
+        "refused": 35,
+        "unknown": 36,
+        "wrong_known": 0
+      }
+    },
+    "regression_older": {
+      "baseline": {
+        "false_suggestions": 5,
+        "hits": 190,
+        "known": 144,
+        "known_correct": 84,
+        "n": 255,
+        "refused": 106,
+        "unknown": 111,
+        "wrong_known": 0
+      },
+      "int4": {
+        "false_suggestions": 7,
+        "hits": 182,
+        "known": 144,
+        "known_correct": 78,
+        "n": 255,
+        "refused": 104,
+        "unknown": 111,
+        "wrong_known": 1
+      },
+      "int8": {
+        "false_suggestions": 7,
+        "hits": 175,
+        "known": 144,
+        "known_correct": 71,
+        "n": 255,
+        "refused": 104,
+        "unknown": 111,
+        "wrong_known": 0
+      }
+    },
+    "validation": {
+      "baseline": {
+        "false_suggestions": 2,
+        "hits": 180,
+        "known": 144,
+        "known_correct": 68,
+        "n": 258,
+        "refused": 112,
+        "unknown": 114,
+        "wrong_known": 2
+      },
+      "int4": {
+        "false_suggestions": 2,
+        "hits": 162,
+        "known": 144,
+        "known_correct": 50,
+        "n": 258,
+        "refused": 112,
+        "unknown": 114,
+        "wrong_known": 1
+      },
+      "int8": {
+        "false_suggestions": 2,
+        "hits": 156,
+        "known": 144,
+        "known_correct": 44,
+        "n": 258,
+        "refused": 112,
+        "unknown": 114,
+        "wrong_known": 0
+      }
+    }
+  },
+  "params": 24985,
+  "promotion": false,
+  "quantization_label_agreement_validation": {
+    "equal": 231,
+    "n": 258
+  },
+  "training": {
+    "batch": 64,
+    "best_val_nll": 0.8985944052597394,
+    "epochs": 50,
+    "history": [
+      1.7218502655647658,
+      1.2963777892216382,
+      1.0027369540474642,
+      0.9041150600360799,
+      0.913619873515268,
+      0.8987878640090902,
+      0.8985944052597394,
+      0.9143946870208289,
+      0.9085538022417958,
+      0.9014539790558106,
+      0.9116678653479061,
+      0.9244328785823869,
+      0.926642592847607,
+      0.9394067156912497,
+      0.9295669687494055,
+      0.9357590998173669,
+      0.9394613207267909,
+      0.9400155960293362,
+      0.9499890935575829,
+      0.9417455928034392,
+      0.9469184031129072,
+      0.945736611556063,
+      0.9499288718621269,
+      0.9484486796834023,
+      0.9481538315482397,
+      0.9536624740348678,
+      0.9520067379317821,
+      0.9546160991235553,
+      0.9564457835052299,
+      0.958602176151956,
+      0.9573524316918862,
+      0.9615934581486113,
+      0.960941092533476,
+      0.9586581386528357,
+      0.9627242853750004,
+      0.9589813583462733,
+      0.9616362911269815,
+      0.9609509447972818,
+      0.9624112785147626,
+      0.9662572625472059,
+      0.9607015038022384,
+      0.9660304665343129,
+      0.9684673563832291,
+      0.9658202128581468,
+      0.9641907805439556,
+      0.9655810231883274,
+      0.9690354524998424,
+      0.9663354658528613,
+      0.9641756637278577,
+      0.9662578608404349
+    ],
+    "initial_val_nll": 2.2028627080354757,
+    "lr": 0.003,
+    "optimizer": "AdamW",
+    "seed": 42,
+    "selected_epoch": 7,
+    "selected_train_nll": 0.07741579279043909,
+    "steps": 1700,
+    "weight_decay": 0.035
+  },
+  "version": "0.4.10-rust"
+}
