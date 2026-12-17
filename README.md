@@ -27,3 +27,12 @@ Leia o [guia de contribuição](CONTRIBUTING.md) e comece pela [issue #1](https:
 ## Nano Configuração — Rust First
 
 [Modelos, pesos reais, checkpoints, dados sintéticos e instruções de reprodução](models/configuration/0.4.13/README.md). O desenvolvimento específico de Nano IA continua neste repositório, com versões experimentais separadas de promoção operacional.
+
+## Apoie o projeto
+
+Se este projeto ajuda no seu trabalho e você quiser contribuir financeiramente com seu desenvolvimento:
+
+- **Pix (chave e-mail):** `pix@ciatto.com.br`
+- **PayPal (e-mail do destinatário):** `paypal@ciatto.com.br`
+
+A contribuição é voluntária e não é necessária para usar o projeto. Confira o destinatário no seu aplicativo antes de confirmar a transferência.
