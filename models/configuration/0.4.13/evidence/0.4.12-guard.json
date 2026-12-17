@@ -1,0 +1,271 @@
+{
+  "caveat": "Frozen 0.4.10 weights; guard opt-in; fresh same-author synthetic probes, not external evaluation. No retraining or external actions.",
+  "control_checks": 48,
+  "experimental": true,
+  "external_actions": 0,
+  "holdout_sha256": "947885926aff853b14aff7ddcd70541f3ba870435a7db266f5031dd6de96e8da",
+  "languages": {
+    "en": {
+      "baseline": {
+        "FalseSuggestions": 2,
+        "Hits": 15,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 10,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 17,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      }
+    },
+    "es": {
+      "baseline": {
+        "FalseSuggestions": 4,
+        "Hits": 12,
+        "KnownCorrect": 4,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 8,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 15,
+        "KnownCorrect": 3,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      }
+    },
+    "pt": {
+      "baseline": {
+        "FalseSuggestions": 2,
+        "Hits": 13,
+        "KnownCorrect": 3,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 10,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 14,
+        "KnownCorrect": 2,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      }
+    }
+  },
+  "latency": {
+    "baseline": {
+      "n": 3600,
+      "p50_ns": 12625,
+      "p95_ns": 21541,
+      "p99_ns": 26250
+    },
+    "strict": {
+      "n": 3600,
+      "p50_ns": 16625,
+      "p95_ns": 30208,
+      "p99_ns": 34958
+    }
+  },
+  "metrics": {
+    "0411": {
+      "baseline": {
+        "FalseSuggestions": 5,
+        "Hits": 51,
+        "KnownCorrect": 20,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 31,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 52,
+        "KnownCorrect": 16,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "0412": {
+      "baseline": {
+        "FalseSuggestions": 8,
+        "Hits": 40,
+        "KnownCorrect": 12,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 28,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 46,
+        "KnownCorrect": 10,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "045": {
+      "baseline": {
+        "FalseSuggestions": 0,
+        "Hits": 80,
+        "KnownCorrect": 41,
+        "KnownN": 48,
+        "N": 87,
+        "UnknownN": 39,
+        "UnknownRefused": 39,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 78,
+        "KnownCorrect": 39,
+        "KnownN": 48,
+        "N": 87,
+        "UnknownN": 39,
+        "UnknownRefused": 39,
+        "WrongKnown": 0
+      }
+    },
+    "046a": {
+      "baseline": {
+        "FalseSuggestions": 1,
+        "Hits": 58,
+        "KnownCorrect": 23,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 35,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 53,
+        "KnownCorrect": 17,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "046b": {
+      "baseline": {
+        "FalseSuggestions": 0,
+        "Hits": 58,
+        "KnownCorrect": 22,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 53,
+        "KnownCorrect": 17,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "047c": {
+      "baseline": {
+        "FalseSuggestions": 0,
+        "Hits": 57,
+        "KnownCorrect": 21,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 54,
+        "KnownCorrect": 18,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "047d": {
+      "baseline": {
+        "FalseSuggestions": 0,
+        "Hits": 49,
+        "KnownCorrect": 13,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 46,
+        "KnownCorrect": 10,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "fresh": {
+      "baseline": {
+        "FalseSuggestions": 0,
+        "Hits": 51,
+        "KnownCorrect": 15,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      },
+      "strict": {
+        "FalseSuggestions": 0,
+        "Hits": 49,
+        "KnownCorrect": 13,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    }
+  },
+  "promotion": false,
+  "session_checks": 2735,
+  "version": "0.4.12-rust",
+  "weights_sha256": "4679f55a20f976eff238648581810ce8dc1e932d51c779c91249408e00e8a4a2"
+}
