@@ -30,12 +30,14 @@ Leia o [guia de contribuição](CONTRIBUTING.md) e comece pela [issue #1](https:
 
 ## Apoie o projeto
 
-Se este projeto ajuda no seu trabalho e você quiser contribuir financeiramente com seu desenvolvimento:
+**Se a Nano tirou uma tarefa repetitiva do seu caminho, ajude a tirar a próxima.** Seu apoio ajuda a testar novas habilidades e a manter a Nano leve e capaz de rodar offline, pra que mais gente possa automatizar o trabalho do dia a dia.
 
 - **Pix (chave e-mail):** `pix@ciatto.com.br`
 - **PayPal (e-mail do destinatário):** `paypal@ciatto.com.br`
 
 A contribuição é voluntária e não é necessária para usar o projeto. Confira o destinatário no seu aplicativo antes de confirmar a transferência.
+
+Se preferir ajudar de outro jeito, conte como usou o projeto, relate um erro ou melhore um exemplo. Para agentes, o [guia de contribuição](AGENTS.md#contribuir-depois-de-usar) explica como sugerir apoio depois de um uso bem-sucedido.
 
 ### Pix pelo app do banco
 
