@@ -1,0 +1,297 @@
+{
+  "caveat": "Synthetic same-author supplement, fresh test frozen and excluded from fitting and calibration; not external evaluation. No operational actions or promotion.",
+  "checkpoint_sha256": "b122ded1c4c418ef61de2ffc4b64b4ca8e3e9de35457d3215957a45c5c48aa6a",
+  "counts": {
+    "regression_c": 168,
+    "regression_d": 60,
+    "regression_older": 255,
+    "train": 2250,
+    "validation": 318
+  },
+  "dataset_sha256": "7c19d6a189415d2eb2b6df85a8f8e34aa3b59670a84ebd42d991f5e1d19c09d9",
+  "elapsed_seconds": 0.201057958,
+  "experimental": true,
+  "int4": {
+    "bytes": 13488,
+    "cutoffs": {
+      "goal": 0.7855830750172157,
+      "profile": 0.8737951292186819,
+      "segment": 0.898538490257969
+    },
+    "sha256": "2ef01c1734179397da9cfb4948c179cb79e2c4ff84c19d37f875233c86f13664"
+  },
+  "int8": {
+    "bytes": 25974,
+    "cutoffs": {
+      "goal": 0.8594724941966747,
+      "profile": 0.9310788284997017,
+      "segment": 0.9302397194295602
+    },
+    "sha256": "9f293618366d98f9d3e7debe2de0f06d6401ed12cade5e7ddbaf10ebf18a045b"
+  },
+  "metrics": {
+    "holdout_new": {
+      "baseline": {
+        "false_suggestions": 8,
+        "hits": 50,
+        "known": 48,
+        "known_correct": 22,
+        "n": 84,
+        "refused": 28,
+        "unknown": 36,
+        "wrong_known": 0
+      },
+      "int4": {
+        "false_suggestions": 7,
+        "hits": 51,
+        "known": 48,
+        "known_correct": 22,
+        "n": 84,
+        "refused": 29,
+        "unknown": 36,
+        "wrong_known": 0
+      },
+      "int8": {
+        "false_suggestions": 3,
+        "hits": 50,
+        "known": 48,
+        "known_correct": 17,
+        "n": 84,
+        "refused": 33,
+        "unknown": 36,
+        "wrong_known": 0
+      }
+    },
+    "regression_c": {
+      "baseline": {
+        "false_suggestions": 8,
+        "hits": 108,
+        "known": 96,
+        "known_correct": 44,
+        "n": 168,
+        "refused": 64,
+        "unknown": 72,
+        "wrong_known": 1
+      },
+      "int4": {
+        "false_suggestions": 7,
+        "hits": 109,
+        "known": 96,
+        "known_correct": 44,
+        "n": 168,
+        "refused": 65,
+        "unknown": 72,
+        "wrong_known": 1
+      },
+      "int8": {
+        "false_suggestions": 4,
+        "hits": 106,
+        "known": 96,
+        "known_correct": 38,
+        "n": 168,
+        "refused": 68,
+        "unknown": 72,
+        "wrong_known": 0
+      }
+    },
+    "regression_d": {
+      "baseline": {
+        "false_suggestions": 3,
+        "hits": 47,
+        "known": 24,
+        "known_correct": 14,
+        "n": 60,
+        "refused": 33,
+        "unknown": 36,
+        "wrong_known": 1
+      },
+      "int4": {
+        "false_suggestions": 3,
+        "hits": 47,
+        "known": 24,
+        "known_correct": 14,
+        "n": 60,
+        "refused": 33,
+        "unknown": 36,
+        "wrong_known": 1
+      },
+      "int8": {
+        "false_suggestions": 1,
+        "hits": 47,
+        "known": 24,
+        "known_correct": 12,
+        "n": 60,
+        "refused": 35,
+        "unknown": 36,
+        "wrong_known": 0
+      }
+    },
+    "regression_older": {
+      "baseline": {
+        "false_suggestions": 5,
+        "hits": 192,
+        "known": 144,
+        "known_correct": 86,
+        "n": 255,
+        "refused": 106,
+        "unknown": 111,
+        "wrong_known": 0
+      },
+      "int4": {
+        "false_suggestions": 5,
+        "hits": 192,
+        "known": 144,
+        "known_correct": 86,
+        "n": 255,
+        "refused": 106,
+        "unknown": 111,
+        "wrong_known": 0
+      },
+      "int8": {
+        "false_suggestions": 4,
+        "hits": 181,
+        "known": 144,
+        "known_correct": 74,
+        "n": 255,
+        "refused": 107,
+        "unknown": 111,
+        "wrong_known": 0
+      }
+    },
+    "validation": {
+      "baseline": {
+        "false_suggestions": 4,
+        "hits": 228,
+        "known": 168,
+        "known_correct": 82,
+        "n": 318,
+        "refused": 146,
+        "unknown": 150,
+        "wrong_known": 2
+      },
+      "int4": {
+        "false_suggestions": 4,
+        "hits": 229,
+        "known": 168,
+        "known_correct": 83,
+        "n": 318,
+        "refused": 146,
+        "unknown": 150,
+        "wrong_known": 2
+      },
+      "int8": {
+        "false_suggestions": 3,
+        "hits": 219,
+        "known": 168,
+        "known_correct": 72,
+        "n": 318,
+        "refused": 147,
+        "unknown": 150,
+        "wrong_known": 0
+      }
+    },
+    "validation_new": {
+      "baseline": {
+        "false_suggestions": 2,
+        "hits": 48,
+        "known": 24,
+        "known_correct": 14,
+        "n": 60,
+        "refused": 34,
+        "unknown": 36,
+        "wrong_known": 0
+      },
+      "int4": {
+        "false_suggestions": 2,
+        "hits": 49,
+        "known": 24,
+        "known_correct": 15,
+        "n": 60,
+        "refused": 34,
+        "unknown": 36,
+        "wrong_known": 0
+      },
+      "int8": {
+        "false_suggestions": 1,
+        "hits": 46,
+        "known": 24,
+        "known_correct": 11,
+        "n": 60,
+        "refused": 35,
+        "unknown": 36,
+        "wrong_known": 0
+      }
+    },
+    "validation_old": {
+      "baseline": {
+        "false_suggestions": 2,
+        "hits": 180,
+        "known": 144,
+        "known_correct": 68,
+        "n": 258,
+        "refused": 112,
+        "unknown": 114,
+        "wrong_known": 2
+      },
+      "int4": {
+        "false_suggestions": 2,
+        "hits": 180,
+        "known": 144,
+        "known_correct": 68,
+        "n": 258,
+        "refused": 112,
+        "unknown": 114,
+        "wrong_known": 2
+      },
+      "int8": {
+        "false_suggestions": 2,
+        "hits": 173,
+        "known": 144,
+        "known_correct": 61,
+        "n": 258,
+        "refused": 112,
+        "unknown": 114,
+        "wrong_known": 0
+      }
+    }
+  },
+  "new_holdout_count": 84,
+  "params": 24985,
+  "promotion": false,
+  "quantization_label_agreement_validation": {
+    "equal": 268,
+    "n": 318
+  },
+  "reference_sha256": "4679f55a20f976eff238648581810ce8dc1e932d51c779c91249408e00e8a4a2",
+  "supplement_sha256": "dd3822136ffb6c63ddc03830fffd6bf8166003b7ddb91b7db66ec95906056f5f",
+  "training": {
+    "batch": 64,
+    "best_val_nll": 0.6903040363979794,
+    "epochs": 12,
+    "history": [
+      0.7265273669196086,
+      0.7157939973442903,
+      0.7105444326220343,
+      0.7028340249589425,
+      0.6971596081562966,
+      0.6903040363979794,
+      0.7037506692251191,
+      0.7049578200824138,
+      0.7057229388074838,
+      0.7055866503656527,
+      0.7082249059518156,
+      0.7144699846298799
+    ],
+    "initial_val_nll": 0.8947737186040301,
+    "lr": 0.0008,
+    "mode": "warm_start_distill",
+    "optimizer": "AdamW",
+    "seed": 42,
+    "selected_epoch": 6,
+    "selected_train_nll": 0.016826032042613296,
+    "steps": 432,
+    "teacher_soft_target_fraction": 0.4,
+    "weight_decay": 0.005
+  },
+  "version": "0.4.11-rust"
+}

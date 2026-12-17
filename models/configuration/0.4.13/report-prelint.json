@@ -1,0 +1,420 @@
+{
+  "caveat": "Rust run compares recorded Go results, not concurrent timing; existing synthetic suites, no new quality claim. No product integration or training.",
+  "experimental": true,
+  "external_actions": 0,
+  "latency": {
+    "go_recorded": {
+      "046b_session": {
+        "n": 3600,
+        "p50_ns": 33792,
+        "p95_ns": 55583,
+        "p99_ns": 78417
+      },
+      "048_session": {
+        "n": 3600,
+        "p50_ns": 32875,
+        "p95_ns": 54000,
+        "p99_ns": 67333
+      }
+    },
+    "rust_new": {
+      "n": 3600,
+      "p50_ns": 19041,
+      "p95_ns": 30375,
+      "p99_ns": 33417
+    },
+    "rust_old": {
+      "n": 3600,
+      "p50_ns": 13167,
+      "p95_ns": 29167,
+      "p99_ns": 34500
+    }
+  },
+  "max_confidence_delta_vs_pytorch": 3.450131302873416e-7,
+  "metrics": {
+    "045": {
+      "046b_neural": {
+        "FalseSuggestions": 2,
+        "Hits": 55,
+        "KnownCorrect": 18,
+        "KnownN": 48,
+        "N": 87,
+        "UnknownN": 39,
+        "UnknownRefused": 37,
+        "WrongKnown": 3
+      },
+      "046b_session": {
+        "FalseSuggestions": 2,
+        "Hits": 75,
+        "KnownCorrect": 38,
+        "KnownN": 48,
+        "N": 87,
+        "UnknownN": 39,
+        "UnknownRefused": 37,
+        "WrongKnown": 0
+      },
+      "047_neural": {
+        "FalseSuggestions": 0,
+        "Hits": 74,
+        "KnownCorrect": 35,
+        "KnownN": 48,
+        "N": 87,
+        "UnknownN": 39,
+        "UnknownRefused": 39,
+        "WrongKnown": 0
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 80,
+        "KnownCorrect": 41,
+        "KnownN": 48,
+        "N": 87,
+        "UnknownN": 39,
+        "UnknownRefused": 39,
+        "WrongKnown": 0
+      }
+    },
+    "046a": {
+      "046b_neural": {
+        "FalseSuggestions": 3,
+        "Hits": 53,
+        "KnownCorrect": 20,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 33,
+        "WrongKnown": 1
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 52,
+        "KnownCorrect": 16,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      },
+      "047_neural": {
+        "FalseSuggestions": 4,
+        "Hits": 58,
+        "KnownCorrect": 26,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 32,
+        "WrongKnown": 0
+      },
+      "048_session": {
+        "FalseSuggestions": 1,
+        "Hits": 58,
+        "KnownCorrect": 23,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 35,
+        "WrongKnown": 0
+      }
+    },
+    "046b": {
+      "046b_neural": {
+        "FalseSuggestions": 0,
+        "Hits": 56,
+        "KnownCorrect": 20,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 54,
+        "KnownCorrect": 18,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      },
+      "047_neural": {
+        "FalseSuggestions": 1,
+        "Hits": 58,
+        "KnownCorrect": 23,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 35,
+        "WrongKnown": 0
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 57,
+        "KnownCorrect": 21,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "047c": {
+      "046b_neural": {
+        "FalseSuggestions": 2,
+        "Hits": 43,
+        "KnownCorrect": 9,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 34,
+        "WrongKnown": 0
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 45,
+        "KnownCorrect": 9,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      },
+      "047_neural": {
+        "FalseSuggestions": 0,
+        "Hits": 58,
+        "KnownCorrect": 22,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 57,
+        "KnownCorrect": 21,
+        "KnownN": 48,
+        "N": 84,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      }
+    },
+    "047d": {
+      "046b_neural": {
+        "FalseSuggestions": 0,
+        "Hits": 46,
+        "KnownCorrect": 10,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 46,
+        "KnownCorrect": 10,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      },
+      "047_neural": {
+        "FalseSuggestions": 3,
+        "Hits": 46,
+        "KnownCorrect": 13,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 33,
+        "WrongKnown": 1
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 48,
+        "KnownCorrect": 12,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 1
+      }
+    },
+    "fresh": {
+      "046b_neural": {
+        "FalseSuggestions": 2,
+        "Hits": 40,
+        "KnownCorrect": 6,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 34,
+        "WrongKnown": 0
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 42,
+        "KnownCorrect": 6,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      },
+      "047_neural": {
+        "FalseSuggestions": 3,
+        "Hits": 48,
+        "KnownCorrect": 15,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 33,
+        "WrongKnown": 0
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 51,
+        "KnownCorrect": 15,
+        "KnownN": 24,
+        "N": 60,
+        "UnknownN": 36,
+        "UnknownRefused": 36,
+        "WrongKnown": 0
+      }
+    },
+    "fresh_en": {
+      "046b_neural": {
+        "FalseSuggestions": 0,
+        "Hits": 14,
+        "KnownCorrect": 2,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 14,
+        "KnownCorrect": 2,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      },
+      "047_neural": {
+        "FalseSuggestions": 1,
+        "Hits": 16,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 11,
+        "WrongKnown": 0
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 17,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      }
+    },
+    "fresh_es": {
+      "046b_neural": {
+        "FalseSuggestions": 0,
+        "Hits": 14,
+        "KnownCorrect": 2,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 14,
+        "KnownCorrect": 2,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      },
+      "047_neural": {
+        "FalseSuggestions": 0,
+        "Hits": 17,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 17,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      }
+    },
+    "fresh_pt": {
+      "046b_neural": {
+        "FalseSuggestions": 2,
+        "Hits": 12,
+        "KnownCorrect": 2,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 10,
+        "WrongKnown": 0
+      },
+      "046b_session": {
+        "FalseSuggestions": 0,
+        "Hits": 14,
+        "KnownCorrect": 2,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      },
+      "047_neural": {
+        "FalseSuggestions": 2,
+        "Hits": 15,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 10,
+        "WrongKnown": 0
+      },
+      "048_session": {
+        "FalseSuggestions": 0,
+        "Hits": 17,
+        "KnownCorrect": 5,
+        "KnownN": 8,
+        "N": 20,
+        "UnknownN": 12,
+        "UnknownRefused": 12,
+        "WrongKnown": 0
+      }
+    }
+  },
+  "neural_predictions_equal": 120,
+  "promotion": false,
+  "session_checks": 2073,
+  "suite_metric_groups_equal": 36,
+  "version": "0.4.9-rust",
+  "weights_and_faq_bytes": 27800
+}

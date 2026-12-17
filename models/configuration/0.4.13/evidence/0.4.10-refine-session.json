@@ -1,0 +1,312 @@
+{
+  "caveat": "Fixed historical regression suites; not a new independent test. No operational actions. Timings sequential on same device.",
+  "experimental": true,
+  "external_actions": 0,
+  "promotion": false,
+  "receipt_sha256": "b44bf26ce24f50a8b969d37a27fb32dff274fd093aef209b743eefe761b34b63",
+  "results": {
+    "baseline": {
+      "latency": {
+        "n": 3600,
+        "p50_ns": 10333,
+        "p95_ns": 28459,
+        "p99_ns": 32667
+      },
+      "metrics": {
+        "045": {
+          "FalseSuggestions": 0,
+          "Hits": 80,
+          "KnownCorrect": 41,
+          "KnownN": 48,
+          "N": 87,
+          "UnknownN": 39,
+          "UnknownRefused": 39,
+          "WrongKnown": 0
+        },
+        "046a": {
+          "FalseSuggestions": 1,
+          "Hits": 58,
+          "KnownCorrect": 23,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 35,
+          "WrongKnown": 0
+        },
+        "046b": {
+          "FalseSuggestions": 0,
+          "Hits": 57,
+          "KnownCorrect": 21,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 0
+        },
+        "047c": {
+          "FalseSuggestions": 0,
+          "Hits": 57,
+          "KnownCorrect": 21,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 1
+        },
+        "047d": {
+          "FalseSuggestions": 0,
+          "Hits": 48,
+          "KnownCorrect": 12,
+          "KnownN": 24,
+          "N": 60,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 1
+        },
+        "fresh": {
+          "FalseSuggestions": 0,
+          "Hits": 51,
+          "KnownCorrect": 15,
+          "KnownN": 24,
+          "N": 60,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 0
+        },
+        "fresh_en": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        },
+        "fresh_es": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        },
+        "fresh_pt": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        }
+      }
+    },
+    "int4": {
+      "latency": {
+        "n": 3600,
+        "p50_ns": 10125,
+        "p95_ns": 26166,
+        "p99_ns": 31041
+      },
+      "metrics": {
+        "045": {
+          "FalseSuggestions": 0,
+          "Hits": 80,
+          "KnownCorrect": 41,
+          "KnownN": 48,
+          "N": 87,
+          "UnknownN": 39,
+          "UnknownRefused": 39,
+          "WrongKnown": 0
+        },
+        "046a": {
+          "FalseSuggestions": 1,
+          "Hits": 58,
+          "KnownCorrect": 23,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 35,
+          "WrongKnown": 0
+        },
+        "046b": {
+          "FalseSuggestions": 0,
+          "Hits": 58,
+          "KnownCorrect": 22,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 0
+        },
+        "047c": {
+          "FalseSuggestions": 0,
+          "Hits": 57,
+          "KnownCorrect": 21,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 1
+        },
+        "047d": {
+          "FalseSuggestions": 0,
+          "Hits": 49,
+          "KnownCorrect": 13,
+          "KnownN": 24,
+          "N": 60,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 1
+        },
+        "fresh": {
+          "FalseSuggestions": 0,
+          "Hits": 51,
+          "KnownCorrect": 15,
+          "KnownN": 24,
+          "N": 60,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 0
+        },
+        "fresh_en": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        },
+        "fresh_es": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        },
+        "fresh_pt": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        }
+      }
+    },
+    "int8": {
+      "latency": {
+        "n": 3600,
+        "p50_ns": 10041,
+        "p95_ns": 22959,
+        "p99_ns": 28459
+      },
+      "metrics": {
+        "045": {
+          "FalseSuggestions": 0,
+          "Hits": 80,
+          "KnownCorrect": 41,
+          "KnownN": 48,
+          "N": 87,
+          "UnknownN": 39,
+          "UnknownRefused": 39,
+          "WrongKnown": 0
+        },
+        "046a": {
+          "FalseSuggestions": 1,
+          "Hits": 59,
+          "KnownCorrect": 24,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 35,
+          "WrongKnown": 0
+        },
+        "046b": {
+          "FalseSuggestions": 0,
+          "Hits": 58,
+          "KnownCorrect": 22,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 0
+        },
+        "047c": {
+          "FalseSuggestions": 0,
+          "Hits": 55,
+          "KnownCorrect": 19,
+          "KnownN": 48,
+          "N": 84,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 1
+        },
+        "047d": {
+          "FalseSuggestions": 0,
+          "Hits": 48,
+          "KnownCorrect": 12,
+          "KnownN": 24,
+          "N": 60,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 0
+        },
+        "fresh": {
+          "FalseSuggestions": 0,
+          "Hits": 50,
+          "KnownCorrect": 14,
+          "KnownN": 24,
+          "N": 60,
+          "UnknownN": 36,
+          "UnknownRefused": 36,
+          "WrongKnown": 0
+        },
+        "fresh_en": {
+          "FalseSuggestions": 0,
+          "Hits": 16,
+          "KnownCorrect": 4,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        },
+        "fresh_es": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        },
+        "fresh_pt": {
+          "FalseSuggestions": 0,
+          "Hits": 17,
+          "KnownCorrect": 5,
+          "KnownN": 8,
+          "N": 20,
+          "UnknownN": 12,
+          "UnknownRefused": 12,
+          "WrongKnown": 0
+        }
+      }
+    }
+  },
+  "session_checks": 3162,
+  "suites_sha256": "7d38d05096f0c19f57c0e6263790d156400cdbe2021ca707bcd9473e0710f2c0",
+  "version": "0.4.10-rust"
+}

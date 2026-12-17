@@ -1,0 +1,3 @@
+# Nano IA — Rust First
+
+Use Rust para novas implementações de inferência, treinamento, quantização, dados e avaliações. Preserve modelos e evidências versionados. Não introduza dependências Go/Python. Use exclusivamente exemplos sintéticos autorizados; nunca exporte dados de clientes, credenciais, logs privados, infraestrutura, ou material de terceiros sem autorização. Separe treino, validação e teste; nenhum modelo tem autoridade para executar ações externas. Exija confirmação explícita para alterar rascunhos. Mantenha os resultados experimentais separados de promoção operacional. Não use fixtures já abertas como evidência de avaliação independente. Preserve o Nano Intent existente e organize os novos modelos por função e versão.

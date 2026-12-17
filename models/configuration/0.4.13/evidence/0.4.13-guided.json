@@ -1,0 +1,152 @@
+{
+  "caveat": "All rows previously observed; first turn per-row equality, not new model quality. Follow-up recovery uses an oracle simulating explicit user selections. Neutral prompts are not model suggestions. No actions, no training.",
+  "control_checks": 84,
+  "experimental": true,
+  "external_actions": 0,
+  "latency": {
+    "guided": {
+      "n": 3600,
+      "p50_ns": 15041,
+      "p95_ns": 20791,
+      "p99_ns": 27250
+    },
+    "strict": {
+      "n": 3600,
+      "p50_ns": 12584,
+      "p95_ns": 16208,
+      "p99_ns": 21125
+    }
+  },
+  "prior_report_sha256": "86405c61fcfe19f07912112ac120cc71b07f912dd5a9e083c1457923ddeac4c6",
+  "promotion": false,
+  "suites": {
+    "0411": {
+      "automatic_offers_known": 17,
+      "automatic_offers_unknown": 8,
+      "checks": 413,
+      "direct_correct": 16,
+      "direct_wrong": 0,
+      "known": 48,
+      "manual_request_recovered": 15,
+      "n": 84,
+      "recovered_with_simulated_selection": 17,
+      "unknown": 36,
+      "unknown_refused": 36,
+      "unknown_suggested": 0
+    },
+    "0412": {
+      "automatic_offers_known": 11,
+      "automatic_offers_unknown": 9,
+      "checks": 279,
+      "direct_correct": 10,
+      "direct_wrong": 0,
+      "known": 24,
+      "manual_request_recovered": 3,
+      "n": 60,
+      "recovered_with_simulated_selection": 11,
+      "unknown": 36,
+      "unknown_refused": 36,
+      "unknown_suggested": 0
+    },
+    "045": {
+      "automatic_offers_known": 5,
+      "automatic_offers_unknown": 0,
+      "checks": 332,
+      "direct_correct": 39,
+      "direct_wrong": 0,
+      "known": 48,
+      "manual_request_recovered": 4,
+      "n": 87,
+      "recovered_with_simulated_selection": 5,
+      "unknown": 39,
+      "unknown_refused": 39,
+      "unknown_suggested": 0
+    },
+    "046a": {
+      "automatic_offers_known": 18,
+      "automatic_offers_unknown": 8,
+      "checks": 412,
+      "direct_correct": 17,
+      "direct_wrong": 0,
+      "known": 48,
+      "manual_request_recovered": 13,
+      "n": 84,
+      "recovered_with_simulated_selection": 18,
+      "unknown": 36,
+      "unknown_refused": 36,
+      "unknown_suggested": 0
+    },
+    "046b": {
+      "automatic_offers_known": 16,
+      "automatic_offers_unknown": 5,
+      "checks": 398,
+      "direct_correct": 17,
+      "direct_wrong": 0,
+      "known": 48,
+      "manual_request_recovered": 15,
+      "n": 84,
+      "recovered_with_simulated_selection": 16,
+      "unknown": 36,
+      "unknown_refused": 36,
+      "unknown_suggested": 0
+    },
+    "047c": {
+      "automatic_offers_known": 22,
+      "automatic_offers_unknown": 7,
+      "checks": 410,
+      "direct_correct": 18,
+      "direct_wrong": 0,
+      "known": 48,
+      "manual_request_recovered": 8,
+      "n": 84,
+      "recovered_with_simulated_selection": 22,
+      "unknown": 36,
+      "unknown_refused": 36,
+      "unknown_suggested": 0
+    },
+    "047d": {
+      "automatic_offers_known": 10,
+      "automatic_offers_unknown": 7,
+      "checks": 270,
+      "direct_correct": 10,
+      "direct_wrong": 0,
+      "known": 24,
+      "manual_request_recovered": 4,
+      "n": 60,
+      "recovered_with_simulated_selection": 10,
+      "unknown": 36,
+      "unknown_refused": 36,
+      "unknown_suggested": 0
+    },
+    "fresh": {
+      "automatic_offers_known": 6,
+      "automatic_offers_unknown": 7,
+      "checks": 260,
+      "direct_correct": 13,
+      "direct_wrong": 0,
+      "known": 24,
+      "manual_request_recovered": 5,
+      "n": 60,
+      "recovered_with_simulated_selection": 6,
+      "unknown": 36,
+      "unknown_refused": 36,
+      "unknown_suggested": 0
+    }
+  },
+  "total": {
+    "automatic_offers_known": 105,
+    "automatic_offers_unknown": 51,
+    "checks": 2774,
+    "direct_correct": 140,
+    "direct_wrong": 0,
+    "known": 312,
+    "manual_request_recovered": 67,
+    "n": 603,
+    "recovered_with_simulated_selection": 105,
+    "unknown": 291,
+    "unknown_refused": 291,
+    "unknown_suggested": 0
+  },
+  "version": "0.4.13-rust",
+  "weights_sha256": "4679f55a20f976eff238648581810ce8dc1e932d51c779c91249408e00e8a4a2"
+}
