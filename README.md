@@ -4,6 +4,7 @@ Família de modelos pequenos e especializados para execução local. Cada modelo
 
 | Modelo | Função | Versão |
 |---|---|---|
+| [Nano Configuração](models/configuration/0.4.13/README.md) | Configuração local, FAQ, confirmação e esclarecimento em Rust | 0.4.13 experimental |
 | [Nano Intent](models/intent/0.1.0/MODEL_CARD.md) | Classificar pedidos curtos em português, inglês e espanhol, com opção de recusar desconhecidos | 0.1.0 experimental |
 
 ## Teste o modelo treinado
@@ -17,8 +18,12 @@ cargo run --offline --quiet -- eval
 
 O Nano Intent usa apenas exemplos sintéticos novos. [Baixe os pesos](models/intent/0.1.0/model/ciatto-nano-intent-0.1.0.tsv) (1.733 bytes) ou veja na ficha como reproduzir o treinamento byte a byte. Ainda é pesquisa, sem validação em tráfego real e sem implantação em produção.
 
-A demo de regras da raiz (`cargo run --offline -- 'status da fila'`) permanece como referência simples, não como modelo treinado. Nenhum código, dado ou peso privado do Ciatto Lab é incluído neste repositório.
+A demo de regras da raiz (`cargo run --offline -- 'status da fila'`) permanece como referência simples, não como modelo treinado. A família Nano Configuração inclui somente exportações Nano autorizadas: código Rust, pesos treinados com dados sintéticos e evidências revisadas, sem dados privados de clientes ou infraestrutura.
 
 ## Contribua
 
 Leia o [guia de contribuição](CONTRIBUTING.md) e comece pela [issue #1](https://github.com/ciatto/nano-ia/issues/1). A licença formal de redistribuição do repositório ainda será definida.
+
+## Nano Configuração — Rust First
+
+[Modelos, pesos reais, checkpoints, dados sintéticos e instruções de reprodução](models/configuration/0.4.13/README.md). O desenvolvimento específico de Nano IA continua neste repositório, com versões experimentais separadas de promoção operacional.
