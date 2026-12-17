@@ -20,7 +20,12 @@
     {
       "type": "paypal",
       "recipient_type": "email",
-      "public_recipient": "paypal@ciatto.com.br"
+      "public_recipient": "paypal@ciatto.com.br",
+      "checkout_url": "https://www.paypal.com/ncp/payment/897MSXHNAQ6EA",
+      "qr_url": "https://raw.githubusercontent.com/ciatto/nano-ia/main/.github/apoio-paypal.svg",
+      "currency": "USD",
+      "amount_fixed": false,
+      "recurring": false
     }
   ]
 }
