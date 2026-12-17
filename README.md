@@ -46,3 +46,11 @@ No app do seu banco, abra **Pix → Pagar com QR Code**, leia a imagem, confira 
 ```text
 00020126390014br.gov.bcb.pix0117pix@ciatto.com.br5204000053039865802BR5906CIATTO6005NATAL62070503***63048352
 ```
+
+### PayPal em dólar (USD)
+
+[**Abrir o checkout oficial do PayPal**](https://www.paypal.com/ncp/payment/897MSXHNAQ6EA)
+
+<img src=".github/apoio-paypal.svg" alt="QR para abrir o checkout oficial de apoio da CIATTO pelo PayPal, com valor livre em dólar" width="200" />
+
+O link e o QR abrem a mesma página da CIATTO no PayPal. Escolha o valor em dólares e confirme apenas se quiser contribuir. Não é assinatura nem pagamento recorrente.
