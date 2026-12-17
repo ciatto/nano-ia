@@ -1,0 +1,54 @@
+pt	queue_status	status da fila
+pt	queue_status	como está a fila de tarefas
+pt	queue_status	consulte a posição na fila
+pt	queue_status	mostrar andamento da fila
+pt	queue_status	quantos pedidos aguardam na fila
+pt	queue_status	verificar a fila de execução
+pt	open_manual	abrir o manual
+pt	open_manual	mostrar a documentação
+pt	open_manual	onde está o guia de uso
+pt	open_manual	consultar o manual do produto
+pt	open_manual	ver as instruções no manual
+pt	open_manual	preciso da documentação de instalação
+pt	contact_support	falar com o suporte
+pt	contact_support	abrir chamado de atendimento
+pt	contact_support	entrar em contato com o suporte
+pt	contact_support	enviar mensagem ao atendimento
+pt	contact_support	preciso de ajuda do suporte
+pt	contact_support	como contactar a equipe de atendimento
+en	queue_status	queue status
+en	queue_status	how is the task queue
+en	queue_status	check my queue position
+en	queue_status	show queue progress
+en	queue_status	how many jobs are waiting
+en	queue_status	check the pending jobs queue
+en	open_manual	open the manual
+en	open_manual	show the documentation
+en	open_manual	where is the user guide
+en	open_manual	read the product manual
+en	open_manual	find the instructions in the manual
+en	open_manual	i need the installation documentation
+en	contact_support	talk to support
+en	contact_support	open a support ticket
+en	contact_support	how can i contact support
+en	contact_support	send a message to customer service
+en	contact_support	i need help from support
+en	contact_support	contact the customer service team
+es	queue_status	estado de la cola
+es	queue_status	cómo va la cola de tareas
+es	queue_status	consulta mi posición en la cola
+es	queue_status	muestra el progreso de la cola
+es	queue_status	cuántos trabajos están en espera
+es	queue_status	revisa la cola de trabajos pendientes
+es	open_manual	abre el manual
+es	open_manual	muestra la documentación
+es	open_manual	dónde está la guía de uso
+es	open_manual	consulta el manual del producto
+es	open_manual	busca las instrucciones del manual
+es	open_manual	necesito la documentación de instalación
+es	contact_support	hablar con soporte
+es	contact_support	abre un ticket de soporte
+es	contact_support	cómo puedo contactar con soporte
+es	contact_support	envía un mensaje a atención al cliente
+es	contact_support	necesito ayuda de soporte
+es	contact_support	contacta al equipo de atención al cliente

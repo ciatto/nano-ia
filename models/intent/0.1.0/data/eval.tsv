@@ -1,0 +1,33 @@
+pt	queue_status	qual a minha posição na fila de tarefas
+pt	queue_status	mostra o status atual da fila
+pt	open_manual	quero ver a documentação e o manual do produto
+pt	open_manual	onde vejo as instruções de instalação
+pt	contact_support	quero falar com a equipe de suporte
+pt	contact_support	como mando mensagem para o atendimento
+pt	unknown	quero falar com o suporte e ver o status da fila
+pt	unknown	mudar minha senha agora
+pt	unknown	por que isso aconteceu
+pt	unknown	manual?
+pt	unknown	
+en	queue_status	show the current status of my queue
+en	queue_status	check how many jobs are still waiting in the queue
+en	open_manual	please open the installation guide
+en	open_manual	show me the product instructions in the manual
+en	contact_support	i want to contact the support team
+en	contact_support	please open a ticket with customer service
+en	unknown	check queue progress and contact support
+en	unknown	change my password
+en	unknown	why did this fail
+en	unknown	support?
+en	unknown	pick a different color
+es	queue_status	muéstrame el estado actual de la cola de tareas
+es	queue_status	consulta cuántos trabajos siguen en cola
+es	open_manual	dónde están las instrucciones de instalación
+es	open_manual	quiero consultar la documentación y el manual
+es	contact_support	quiero hablar con el equipo de soporte
+es	contact_support	cómo mando un mensaje a atención al cliente
+es	unknown	revisa la cola y abre un ticket de soporte
+es	unknown	cambia mi contraseña
+es	unknown	por qué pasó eso
+es	unknown	cola?
+es	unknown	qué tiempo hace

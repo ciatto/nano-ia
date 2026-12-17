@@ -1,23 +1,24 @@
-# Nano IA
+# CIATTO Nano IAs
 
-Experimentos da CIATTO com modelos pequenos, execução local em Rust e avaliações reproduzíveis. O objetivo é resolver decisões estreitas sem depender de uma API de IA, como reconhecer uma intenção conhecida ou devolver `unknown` quando o pedido for ambíguo.
+Família de modelos pequenos e especializados para execução local. Cada modelo tem sua própria função, versão, pesos e executável em Rust.
 
-**Estado atual:** pesquisa, sem implantação produtiva. A demonstração abaixo usa correspondência exata de frases inventadas. **Não é um modelo treinado**, não é um benchmark e não carrega pesos. Os experimentos, datasets e pesos internos continuam no Ciatto Lab.
+| Modelo | Função | Versão |
+|---|---|---|
+| [Nano Intent](models/intent/0.1.0/MODEL_CARD.md) | Classificar pedidos curtos em português, inglês e espanhol, com opção de recusar desconhecidos | 0.1.0 experimental |
 
-## Rode localmente
-
-Requisitos: Rust e Cargo. Não há dependências externas, chaves ou conta CIATTO.
+## Teste o modelo treinado
 
 ```sh
+cd models/intent/0.1.0
 cargo test --offline
-cargo run --offline -- "¿Estado de la cola?"
-cargo run --offline -- "fila ou manual?"
+cargo run --offline --quiet -- predict 'qual a minha posição na fila de tarefas'
+cargo run --offline --quiet -- eval
 ```
 
-O primeiro exemplo de execução retorna `queue_status`; o segundo retorna `unknown`. A demo nunca consulta ou aciona uma ferramenta.
+O Nano Intent usa apenas exemplos sintéticos novos. [Baixe os pesos](models/intent/0.1.0/model/nano-ia-v0.1.tsv) (1.733 bytes) ou veja na ficha como reproduzir o treinamento byte a byte. Ainda é pesquisa, sem validação em tráfego real e sem implantação em produção.
+
+A demo de regras da raiz (`cargo run --offline -- 'status da fila'`) permanece como referência simples, não como modelo treinado. Nenhum código, dado ou peso privado do Ciatto Lab é incluído neste repositório.
 
 ## Contribua
 
-Comece pela [issue #1](https://github.com/ciatto/nano-ia/issues/1): melhore a classificação de frases ambíguas sem aumentar a Nano nem reduzir as recusas corretas. Para detalhes sobre testes e dados, veja [CONTRIBUTING.md](CONTRIBUTING.md).
-
-A licença de distribuição do código público será definida separadamente. A abertura deste repositório não altera a licença do código ou dos artefatos do Lab.
+Leia o [guia de contribuição](CONTRIBUTING.md) e comece pela [issue #1](https://github.com/ciatto/nano-ia/issues/1). A licença formal de redistribuição do repositório ainda será definida.
