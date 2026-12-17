@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "purpose": "voluntary_project_support",
+  "display_name": "CIATTO",
+  "repository": "ciatto/nano-ia",
+  "info_url": "https://github.com/ciatto/nano-ia#apoie-o-projeto",
+  "required_for_use": false,
+  "automatic_charge": false,
+  "payer_authorization_required": true,
+  "payment_methods": [
+    {
+      "type": "pix",
+      "key_type": "email",
+      "public_recipient": "pix@ciatto.com.br",
+      "currency": "BRL"
+    },
+    {
+      "type": "paypal",
+      "recipient_type": "email",
+      "public_recipient": "paypal@ciatto.com.br"
+    }
+  ]
+}
