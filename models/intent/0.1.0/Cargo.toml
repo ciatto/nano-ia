@@ -1,5 +1,5 @@
 [package]
-name = "nano-ia-learned"
+name = "ciatto-nano-intent"
 version = "0.1.0"
 edition = "2021"
 publish = false

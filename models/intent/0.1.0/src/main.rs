@@ -8,7 +8,7 @@ use std::{
 
 const LABELS: [&str; 3] = ["queue_status", "open_manual", "contact_support"];
 const UNKNOWN: &str = "unknown";
-const MODEL: &str = include_str!("../model/nano-ia-v0.1.tsv");
+const MODEL: &str = include_str!("../model/ciatto-nano-intent-0.1.0.tsv");
 const TRAIN: &str = include_str!("../data/train.tsv");
 const EVAL: &str = include_str!("../data/eval.tsv");
 const HEADER: &str = "nano-ia/1\tqueue_status\topen_manual\tcontact_support";
@@ -175,7 +175,7 @@ fn run() -> Result<(), Box<dyn Error>> {
         [cmd, path] if cmd == "train" => fs::write(path, encode(&train()))?,
         [cmd] if cmd == "eval" => metrics(&decode(MODEL)?),
         [cmd, text] if cmd == "predict" => println!("{}", classify(&decode(MODEL)?, text)),
-        _ => return Err("Uso: nano-ia-learned train ARQUIVO | eval | predict \"frase\"".into()),
+        _ => return Err("Uso: ciatto-nano-intent train ARQUIVO | eval | predict \"frase\"".into()),
     }
     Ok(())
 }

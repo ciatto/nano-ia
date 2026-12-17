@@ -3,6 +3,7 @@ language:
   - pt
   - en
   - es
+pipeline_tag: text-classification
 tags:
   - rust
   - synthetic-data
@@ -18,7 +19,7 @@ This is an independent public research model, not an export of the private CIATT
 
 ## Run and reproduce
 
-Run these commands in `models/intent/0.1.0` in [the Rust repository](https://github.com/ciatto/nano-ia); this is a custom TSV, **not** a Transformers or GGUF model. Hosted inference support is not assumed.
+Run these commands in `models/intent/0.1.0` in [the Rust repository](https://github.com/ciatto/nano-ia). This is a custom TSV, **not** a Transformers or GGUF model. Hosted inference support is not assumed.
 
 ```sh
 cargo run --offline --quiet -- predict 'qual a minha posição na fila de tarefas'
@@ -26,7 +27,7 @@ cargo run --offline --quiet -- predict 'mudar minha senha agora'
 cargo run --offline --quiet -- eval
 cargo test --offline
 cargo run --offline --quiet -- train /tmp/nano-ia-retrained.tsv
-cmp model/nano-ia-v0.1.tsv /tmp/nano-ia-retrained.tsv
+cmp model/ciatto-nano-intent-0.1.0.tsv /tmp/nano-ia-retrained.tsv
 ```
 
 Expected predictions in order: `queue_status`, `unknown`. SHA-256 of the released TSV: `b8acb1179b52cc7c39ebaae5497e74f10edb477abb28d9ffbc28086da9a9baaf`.
